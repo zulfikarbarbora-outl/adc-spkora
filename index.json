@@ -1,0 +1,19 @@
+{
+  "library": "SP Kora",
+  "format": "opus-48k",
+  "fileCount": 2,
+  "files": [
+    {
+      "file": "Kora_C3.opus",
+      "name": "Kora_C3",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-spkora/main/Kora_C3.opus",
+      "size": 2294
+    },
+    {
+      "file": "Kora_F_2.opus",
+      "name": "Kora_F_2",
+      "url": "https://raw.githubusercontent.com/zulfikarbarbora-outl/adc-spkora/main/Kora_F_2.opus",
+      "size": 4607
+    }
+  ]
+}
